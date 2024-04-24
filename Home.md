@@ -12,4 +12,5 @@ Welcome to the Dragon-Edu wiki!
 
 整个系统需要的基础服务设施如下。
 
-![image](https://github.com/Xiamu-ssr/Dragon-Edu/assets/77220168/f5bf0ecb-08bf-4407-ba90-3ebbc85ad1b1)
+![image](https://github.com/Xiamu-ssr/Dragon-Edu/assets/77220168/940aefff-611f-4d55-8000-7ecf3265f444)
+
